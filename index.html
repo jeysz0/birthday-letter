@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday, Mom! 🎂❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         BACKGROUND
+         ===================================================== -->
+
+    <div class="background">
+        <div id="flowers"></div>
+        <div id="balloons"></div>
+    </div>
+
+
+    <!-- =====================================================
+         MUSIC
+         NOTE:
+         Put yammy.mp4 in the same folder as this HTML file.
+         ===================================================== -->
+
+    <audio id="music" src="yammy.mp4" loop></audio>
+
+    <button id="musicButton">
+        🎵 <span id="musicText">Play Music</span>
+    </button>
+
+
+    <!-- =====================================================
+         ENVELOPE
+         ===================================================== -->
+
+    <section id="envelopeSection">
+
+        <p class="small-heading">
+            A special birthday message for Mom ❤️
+        </p>
+
+
+        <!-- =================================================
+             LEFT STICKER
+             
+             NOTE:
+             Replace "mom-sticker-left.jpg" with your image.
+             ================================================= -->
+
+        <div class="sticker left-sticker">
+
+            <img
+                src="mom-sticker-left.jpg"
+                alt="Replace with Mom's photo"
+            >
+
+            <small>
+                📝 Replace image
+            </small>
+
+        </div>
+
+
+        <!-- =================================================
+             RIGHT STICKER
+             
+             NOTE:
+             Replace "mom-sticker-right.jpg" with your image.
+             ================================================= -->
+
+        <div class="sticker right-sticker">
+
+            <img
+                src="mom-sticker-right.jpg"
+                alt="Replace with Mom's photo"
+            >
+
+            <small>
+            </small>
+
+        </div>
+
+
+        <!-- ENVELOPE -->
+
+        <button
+            id="envelope"
+            class="envelope"
+            aria-label="Open birthday letter"
+        >
+
+            <!-- Letter sticking out -->
+
+            <div class="paper">
+
+                <strong>
+                    🎂 Happy Birthday!
+                </strong>
+
+                <div class="paper-lines">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+
+
+            <!-- Envelope body -->
+
+            <div class="envelope-left"></div>
+
+            <div class="envelope-right"></div>
+
+            <div class="envelope-bottom"></div>
+
+
+            <!-- Envelope flap -->
+
+            <div class="flap">
+
+                <div class="seal">
+                    ❤️
+                </div>
+
+            </div>
+
+        </button>
+
+
+        <p id="tapText">
+            Tap the envelope to open it 🎁
+        </p>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         LETTER
+         ===================================================== -->
+
+    <section id="letterSection">
+
+        <div class="letter">
+
+
+            <!-- =================================================
+                 EDITABLE NOTE
+                 ================================================= -->
+
+            <div class="edit-note">
+            </div>
+
+
+            <!-- =================================================
+                 EDITABLE TITLE
+                 ================================================= -->
+
+            <h1>
+                Happy Birthday, Mang! 🎂
+            </h1>
+
+
+            <!-- =================================================
+                 EDITABLE GREETING
+                 ================================================= -->
+
+            <h2>
+                Dear Mama At,
+            </h2>
+
+
+            <!-- =================================================
+                 LETTER CONTENT
+                 
+                 The actual text is inside script.js.
+                 Look for:
+                 
+                 const letterParagraphs
+                 
+                 ================================================= -->
+
+            <div id="letterText"></div>
+
+
+            <!-- =================================================
+                 EDITABLE SIGNATURE
+                 ================================================= -->
+
+            <div class="signature">
+
+                <p>
+                    Letter from your son,
+                </p>
+
+                <strong>
+                    Kuya Biboy ❤️
+                </strong>
+
+            </div>
+
+
+            <!-- =================================================
+                 HEART PHOTO
+                 
+                 NOTE:
+                 Replace the image later.
+                 ================================================= -->
+
+            <div class="photo-section">
+
+                <div class="heart-image">
+
+                    <img
+                        src="mom-sticker-middle.jpg"
+                        alt="Replace with your favorite photo"
+                    >
+
+                </div>
+
+                <div class="edit-note">
+                
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         MEMORIES
+         ===================================================== -->
+
+    <section id="memories">
+
+        <h2>
+           🌼🌼🌼
+        </h2>
+
+
+        <div class="gallery">
+
+
+            <!-- PHOTO 1 -->
+
+            <div class="photo-card">
+
+                <img
+                    src="mom-sticker-left.jpg"
+                    alt="Replace photo"
+                >
+
+                <p>
+              
+                </p>
+
+            </div>
+
+
+            <!-- PHOTO 2 -->
+
+            <div class="photo-card">
+
+                <img
+                    src="mom-sticker-right.jpg"
+                    alt="Replace photo"
+                >
+
+                <p>
+                  
+                </p>
+
+            </div>
+
+
+            <!-- PHOTO 3 -->
+
+            <div class="photo-card empty-photo">
+
+                 <img
+                    src="mom-sticker-middle.jpg"
+                    alt="Replace photo"
+                >
+
+                <p>
+                    
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         READ AGAIN
+         ===================================================== -->
+
+    <div id="readAgain">
+
+        <button>
+            ↺ Read Again
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
